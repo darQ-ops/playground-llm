@@ -1,0 +1,30 @@
+site_name: KubeCon + CloudNativeCon Europe 2026 Archive
+site_description: Session transcripts and summaries from Amsterdam
+dev_addr: 127.0.0.1:8767
+theme:
+  name: materialx
+  palette:
+    primary: teal
+    accent: teal
+  features:
+    - navigation.top
+    - search.highlight
+  font: false
+plugins:
+  - search
+nav:
+  - Archive: index.md
+  - Sessions: sessions.md
+  - Technologies: technologies.md
+not_in_nav: |
+  /sessions/
+  /technologies/
+  /technology-directory.md
+hooks:
+  - technology_graph.py
+extra_css:
+  - assets/archive.css
+extra_javascript:
+  - assets/technology-map.js
+markdown_extensions:
+  - attr_list

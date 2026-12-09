@@ -1,0 +1,111 @@
+.archive-button {
+  display: inline-block;
+  padding: .6rem 1rem;
+  background: #254ea1;
+  color: #fff;
+  border-radius: .35rem;
+  font-weight: 600;
+}
+
+.archive-button:hover,
+.archive-button:focus {
+  background: #183474;
+  color: #fff;
+}
+
+.transcript-details .transcript-open,
+.session-ok {
+  color: #1b7a39;
+  font-size: 1.15em;
+  font-weight: 700;
+}
+
+.session-ok-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.heat-map-scroll {
+  max-width: 100%;
+  overflow: auto;
+}
+
+.md-typeset table.heat-map {
+  display: table;
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 3px;
+  font-variant-numeric: tabular-nums;
+}
+
+.md-typeset table.heat-map :is(th, td) {
+  min-width: 2rem;
+  padding: 0;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.md-typeset table.heat-map th {
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset table.heat-map th[scope="col"]:not(:first-child) {
+  writing-mode: vertical-rl;
+  rotate: 180deg;
+  height: 7rem;
+  padding: .3rem;
+}
+
+.md-typeset table.heat-map th:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  min-width: 5.5rem;
+  padding: .25rem;
+  text-align: left;
+}
+
+.heat-cell {
+  display: block;
+  width: 100%;
+  min-height: 2rem;
+  border: 1px solid transparent;
+  border-radius: .2rem;
+  color: #142646;
+  cursor: pointer;
+  font-weight: 650;
+}
+
+.heat-map td.heat-empty {
+  color: var(--md-default-fg-color--light);
+}
+
+.heat-cell:focus-visible,
+.heat-cell[aria-pressed="true"] {
+  outline: 2px solid #cf4b00;
+  outline-offset: -2px;
+}
+
+.heat-diagonal { background: #fff; border-color: #5c74a3; }
+.heat-1 { background: #e8f1ff; }
+.heat-2 { background: #cadfff; }
+.heat-3 { background: #9dc2f8; }
+.heat-4 { background: #3a6cb5; color: #fff; }
+.heat-5 { background: #194382; color: #fff; }
+
+.heat-results {
+  margin-top: 1rem;
+  padding: .6rem .8rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+}
+
+.md-typeset img[src$="/youtube.svg"] {
+  width: 1.65rem;
+  height: 1.65rem;
+  vertical-align: middle;
+}
